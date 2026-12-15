@@ -1,0 +1,5 @@
+name: "self_review_and_memory_care"
+title: "振り返りと記憶の手入れ"
+description: "Record failures and lessons, resolve memory conflicts without silent overwrites, propose skill extraction safely, and run a final check before delivery. No external code, no auto-install, no external memory service."
+category: "Productivity"
+include_in_prompt: true

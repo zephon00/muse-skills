@@ -1,0 +1,5 @@
+name: "third_party_ai_consultation"
+title: "第三者AI相談"
+description: "Ask external AIs such as ChatGPT or Gemini for a third-party opinion: get permission before sending, prepare a self-contained brief, cross-share answers for rebuttal, and report adopted vs unadopted suggestions separately."
+category: "Productivity"
+include_in_prompt: true

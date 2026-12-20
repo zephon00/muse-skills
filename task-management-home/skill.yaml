@@ -1,0 +1,5 @@
+name: "task_management_home"
+title: "タスク管理ホーム"
+description: "Build and operate a personal task-management space with a compact list, optional due dates and times, 10-minute reminders, a shopping memo tab, and an optional morning report."
+category: "Productivity"
+include_in_prompt: true

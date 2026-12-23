@@ -1,0 +1,5 @@
+name: "live2d_blender_psd"
+title: "PSD立ち絵をBlenderでLive2D風に動かす"
+description: "Convert a layered PSD standing illustration into a Blender rig with blink, mouth, and swing animation, then verify expression layers, layer order, camera framing, and MP4 output. Uses a user-provided kit or equivalent scripts; does not redistribute unlicensed code."
+category: "Video"
+include_in_prompt: true

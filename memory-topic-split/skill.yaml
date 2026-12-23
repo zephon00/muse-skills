@@ -1,0 +1,5 @@
+name: "memory_topic_split"
+title: "メモリーの分冊化（索引と話題別ファイル）"
+description: "Split a large always-loaded memory file into a short index plus topic files read only when relevant, with backup, classification, compatibility checks, and rollback. No external code or memory service."
+category: "Productivity"
+include_in_prompt: true
